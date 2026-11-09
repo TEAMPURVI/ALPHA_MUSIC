@@ -12,7 +12,7 @@ pillow==10.0.1
 psutil
 py-tgcalls==0.9.7
 pykeyboard
-#pyrogram==2.0.106
+six
 pyrofork
 python-dotenv
 pyyaml
